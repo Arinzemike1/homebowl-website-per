@@ -81,13 +81,6 @@ export default function Hero() {
         style={desktop ? { y: textY, opacity: textOpacity } : undefined}
         className="relative z-20 mx-auto w-full max-w-7xl px-5 pt-32 sm:px-8 lg:pb-28 lg:pt-32"
       >
-        <FadeUp trigger="mount" delay={d} y={16}>
-          <span className="inline-flex items-center gap-2 rounded-full border border-ivory/15 bg-ivory/5 px-4 py-1.5 text-[13px] font-medium tracking-wide text-ivory/80 backdrop-blur">
-            <span className="size-1.5 animate-pulse rounded-full bg-tangerine" />
-            Good food. Home made.
-          </span>
-        </FadeUp>
-
         <h1 className="display mt-6 text-[clamp(3.2rem,min(7.4vw,11vh),7.8rem)] uppercase">
           {["Meet", "Trusted", "Home"].map((word, i) => (
             <span key={word} className="block overflow-hidden pt-[0.05em]">
@@ -104,7 +97,7 @@ export default function Hero() {
           <ScriptWord
             trigger="mount"
             delay={d + 0.55}
-            className="relative -mt-[0.5em] ml-[0.02em] block text-[1.5em]"
+            className="relative mt-[-0.5em] ml-[0.02em] block text-[1.5em]"
           >
             Chefs
           </ScriptWord>
@@ -133,7 +126,7 @@ export default function Hero() {
       {/* Hand-held bowl over the checker cloth (post 2) */}
       <motion.div
         style={desktop ? { y: visualY, scale: visualScale } : undefined}
-        className="pointer-events-none relative z-10 mt-6 ml-auto aspect-[964/1040] w-[108vw] max-w-[860px] origin-bottom translate-x-[6%] sm:w-[82vw] lg:absolute lg:bottom-0 lg:right-0 lg:mt-0 lg:w-[45vw] lg:translate-x-[3%]"
+        className="pointer-events-none relative z-10 mt-6 ml-auto aspect-964/1040 w-[108vw] max-w-215 origin-bottom translate-x-[6%] sm:w-[82vw] lg:absolute lg:bottom-0 lg:right-0 lg:mt-0 lg:w-[45vw] lg:translate-x-[3%]"
       >
         <motion.div
           className="checker absolute bottom-0 left-[23%] h-[30%] w-[56%] origin-bottom [--cell:clamp(18px,2.4vw,34px)]"
@@ -231,7 +224,7 @@ export default function Hero() {
         >
           <motion.div
             style={{ x: farX, y: farY }}
-            className="absolute -left-[16%] top-[15%]"
+            className="absolute left-[-16%] top-[15%]"
           >
             <motion.div
               initial={{ opacity: 0, x: -30, scale: 0.9 }}

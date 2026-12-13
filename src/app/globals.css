@@ -272,6 +272,76 @@ body {
 }
 
 /* ---------------------------------------------------------------------------
+   Policy pages (terms, privacy, refunds, delivery)
+   --------------------------------------------------------------------------- */
+
+/* In the components layer so utility classes on individual elements still win. */
+@layer components {
+  .legal-prose {
+    color: var(--color-brown-mid);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+  }
+  .legal-prose h2 {
+    margin-top: 3rem;
+    font-family: var(--font-fraunces-var), Georgia, serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-brown);
+  }
+  .legal-prose h3 {
+    margin-top: 1.75rem;
+    font-weight: 700;
+    color: var(--color-brown);
+  }
+  .legal-prose p,
+  .legal-prose ul,
+  .legal-prose ol {
+    margin-top: 1rem;
+  }
+  .legal-prose ul {
+    list-style: disc;
+    padding-left: 1.4rem;
+  }
+  .legal-prose ol {
+    list-style: decimal;
+    padding-left: 1.4rem;
+  }
+  .legal-prose li + li {
+    margin-top: 0.4rem;
+  }
+  .legal-prose li::marker {
+    color: var(--color-burnt-orange);
+  }
+  .legal-prose strong {
+    color: var(--color-brown);
+  }
+  .legal-prose a {
+    color: var(--color-burnt-orange);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .legal-prose table {
+    margin-top: 1.25rem;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .legal-prose th,
+  .legal-prose td {
+    border-bottom: 1px solid rgba(44, 26, 14, 0.15);
+    padding: 0.75rem 0.75rem 0.75rem 0;
+    text-align: left;
+    vertical-align: top;
+  }
+  .legal-prose th {
+    color: var(--color-brown);
+  }
+}
+
+/* ---------------------------------------------------------------------------
    Intro curtain — pure CSS so the page never depends on JS to become visible.
    The inline script in layout.tsx marks repeat visits to skip it.
    --------------------------------------------------------------------------- */
